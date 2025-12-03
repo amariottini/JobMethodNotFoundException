@@ -20,7 +20,7 @@ public class CustomJobActivator implements JobActivator {
                 try {
                     return type.cast(jobHandlerClass.getDeclaredConstructor().newInstance());
                 } catch (Exception e) {
-                    throw new JobActivatorShutdownException("Job handler class " + jobHandlerClass.getName() + " does not have a constructor with a single Configuration parameter", e);
+                    throw new JobActivatorShutdownException("Error", e);
                 }
             }
         }
