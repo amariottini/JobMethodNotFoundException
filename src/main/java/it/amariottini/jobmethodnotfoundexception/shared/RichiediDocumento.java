@@ -1,4 +1,4 @@
-package it.amariottini.jobmethodnotfoundexception;
+package it.amariottini.jobmethodnotfoundexception.shared;
 
 import org.jobrunr.jobs.lambdas.JobRequest;
 

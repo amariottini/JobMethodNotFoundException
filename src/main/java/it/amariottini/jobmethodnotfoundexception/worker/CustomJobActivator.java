@@ -1,5 +1,6 @@
-package it.amariottini.jobmethodnotfoundexception;
+package it.amariottini.jobmethodnotfoundexception.worker;
 
+import it.amariottini.jobmethodnotfoundexception.shared.RichiediDocumentoHandler;
 import org.jobrunr.server.JobActivator;
 import org.jobrunr.server.JobActivatorShutdownException;
 

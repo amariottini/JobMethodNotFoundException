@@ -1,5 +1,6 @@
 package it.amariottini.jobmethodnotfoundexception;
 
+import it.amariottini.jobmethodnotfoundexception.worker.CustomJobActivator;
 import org.jobrunr.configuration.JobRunr;
 import org.jobrunr.jobs.JobId;
 import org.jobrunr.jobs.lambdas.JobRequest;
