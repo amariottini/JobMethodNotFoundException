@@ -22,5 +22,7 @@ dependencies {
 
     implementation("org.jobrunr:jobrunr:[8.3.0]")
     implementation("com.google.code.gson:gson:[2.13.2]")
+    implementation("org.slf4j:slf4j-api:2.0.+")
+    implementation("ch.qos.logback:logback-classic:1.5.+")
 
 }
