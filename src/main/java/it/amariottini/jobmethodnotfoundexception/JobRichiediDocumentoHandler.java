@@ -1,6 +1,8 @@
 package it.amariottini.jobmethodnotfoundexception;
 
-public class JobRichiediDocumentoHandler implements RichiediDocumentoHandler {
+import org.jobrunr.jobs.lambdas.JobRequestHandler;
+
+public class JobRichiediDocumentoHandler implements JobRequestHandler<RichiediDocumento> {
 
     @Override
     public void run(RichiediDocumento req) {

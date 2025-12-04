@@ -21,7 +21,6 @@ public class JobExecutor {
 
     private static void start() {
         JobRunr.configure()
-                .useJobActivator(new CustomJobActivator())
                 .useStorageProvider(new InMemoryStorageProvider())
                 .useBackgroundJobServer()
                 .initialize();

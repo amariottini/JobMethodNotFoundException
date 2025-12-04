@@ -11,8 +11,8 @@ public class RichiediDocumento implements JobRequest {
     }
 
     @Override
-    public Class<RichiediDocumentoHandler> getJobRequestHandler() {
-        return RichiediDocumentoHandler.class;
+    public Class<JobRichiediDocumentoHandler> getJobRequestHandler() {
+        return JobRichiediDocumentoHandler.class;
     }
 
     public String getField() {
